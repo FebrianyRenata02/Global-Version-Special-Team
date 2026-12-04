@@ -427,7 +427,7 @@
                                     <img src="tigers_403.png" alt="Tigers" class="w-full h-full object-cover">
                                 </div>
                                 <span class="text-[10px] bg-purple-950 text-purple-300 px-3 py-1 rounded-full font-bold border border-purple-500/30 mb-2">FOUNDER</span>
-                                <h3 class="text-lg font-bold text-white mb-1">Tigers 🐯</h3>
+                                <h3 class="text-lg font-bold text-white mb-1">Tigers ☕</h3>
                                 <p class="text-purple-400 text-xs font-semibold mb-3 leading-snug">Full-Stack</p>
                                 <p class="text-white text-xs leading-relaxed mb-3">Pengarah strategi dan koordinator seluruh proyek Comunity</p>
                                 <p class="text-gray-400 text-xs leading-relaxed">Fullstack Berpengalaman dengan keahlian dalam berbagai teknologi Front-End dan Back-End, Network Engineer, Cyber Security.<br><br>Pengelola infrastruktur server dan keamanan jaringan.</p>
