@@ -446,7 +446,7 @@
                                 </div>
                                 <span class="text-[10px] font-bold px-3 py-1 rounded-full border mb-2" style="background-color: rgba(230, 126, 34, 0.15); color: #e67e22; border-color: rgba(230, 126, 34, 0.3);">CHIEF</span>
                                 <h3 class="text-lg font-bold text-white mb-1">Smoker 🚬</h3>
-                                <p class="text-xs font-semibold mb-3 leading-snug" style="color: #e67e22;">UI/UX & Graphic Lead</p>
+                                <p class="text-xs font-semibold mb-3 leading-snug" style="color: #e67e22;">UI/UX & Graphic Design</p>
                                 <p class="text-white text-xs leading-relaxed mb-3">Memimpin dan membimbing para Creative</p>
                                 <p class="text-gray-400 text-xs leading-relaxed">Spesialis desain UI/UX dengan pengalaman 5 tahun menciptakan antarmuka yang intuitif dan menarik untuk pengguna.</p>
                             </div>
